@@ -4,7 +4,7 @@ using System.Text;
 
 namespace Ecommerce.Data.Entity.Models.Common
 {
-    public interface IAuditableEntity<T>
+    public interface IAuditableEntity<T> where T : struct
     {
         public T CreatedBy { get; set; }
         public T? UpdatedBy { get; set; }

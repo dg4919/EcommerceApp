@@ -18,7 +18,24 @@ namespace Ecommerce.Data.Configuration.Config
                .HasColumnName("OrderId")
                .ValueGeneratedOnAdd()
                .UseIdentityColumn(seed: 1001, increment: 1);
-           
+
+            // audit properties
+            builder
+               .Property(x => x.CreatedBy)
+               .IsRequired();
+
+            builder
+               .Property(x => x.UpdatedBy)
+               .IsRequired(false);
+
+            builder
+               .Property(x => x.CreatedDate)
+               .IsRequired();
+
+            builder
+               .Property(x => x.UpdatedDate)
+               .IsRequired(false);
+
             // check constraints
             builder
                .ToTable("TblOrder");

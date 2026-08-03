@@ -34,6 +34,23 @@ namespace Ecommerce.Data.Configuration.Config
                .HasColumnType("decimal(18,2)")
                .IsRequired();
 
+            // audit properties
+            builder
+               .Property(x => x.CreatedBy)
+               .IsRequired();
+
+            builder
+               .Property(x => x.UpdatedBy)
+               .IsRequired(false);
+
+            builder
+               .Property(x => x.CreatedDate)
+               .IsRequired();
+
+            builder
+               .Property(x => x.UpdatedDate)
+               .IsRequired(false);
+
             // check constraints
             builder
                .ToTable("TblProduct", t => t.HasCheckConstraint("CK_Product_Price", "[Price] >= 100"));

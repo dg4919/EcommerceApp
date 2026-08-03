@@ -25,6 +25,14 @@ namespace Ecommerce.Data.Context
             //optionsBuilder.UseLazyLoadingProxies();
         }
 
+        public async Task<IEnumerable<TEntity>> ExecuteQueryAsync<TEntity>(string sqlQuery, params object[] parameters)
+        {
+            // This method is a placeholder for raw SQL execution
+            // Entity Framework Set<T>() requires reference types
+            // If you need this functionality, implement it as an extension or use FromSqlRaw on specific DbSets
+            throw new NotImplementedException("Use FromSqlRaw on specific DbSet instead");
+        }
+
         public DbSet<Order> Orders { get; set; }
         public DbSet<Product> Products { get; set; }
     }

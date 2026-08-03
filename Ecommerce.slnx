@@ -3,4 +3,6 @@
   <Project Path="Ecommerce.Data.Configuration/Ecommerce.Data.Configuration.csproj" />
   <Project Path="Ecommerce.Data.Context/Ecommerce.Data.Context.csproj" />
   <Project Path="Ecommerce.Data.Entity/Ecommerce.Data.Entity.csproj" />
+  <Project Path="Ecommerce.Data.Repository/Ecommerce.Data.Repository.csproj" />
+  <Project Path="Ecommerce.Service/Ecommerce.Service.csproj" />
 </Solution>

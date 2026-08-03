@@ -4,11 +4,11 @@ using System.Text;
 
 namespace Ecommerce.Data.Entity.Models.Common
 {
-    public abstract class AuditableEntity<T> : IAuditableEntity<T>
+    public abstract class AuditableEntity<T> : BaseEntity, IAuditableEntity<T> where T : struct
     {
-        public T CreatedBy { get => throw new NotImplementedException(); set => throw new NotImplementedException(); }
-        public T? UpdatedBy { get => throw new NotImplementedException(); set => throw new NotImplementedException(); }
+        public T CreatedBy { get; set; }
+        public T? UpdatedBy { get; set; }
         public DateTime CreatedDate { get; set; } = DateTime.Now;
-        public DateTime? UpdatedDate { get => throw new NotImplementedException(); set => throw new NotImplementedException(); }
+        public DateTime? UpdatedDate { get; set; }
     }
 }
