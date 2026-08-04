@@ -1,15 +1,17 @@
 using Ecommerce.Data.Context;
+using Ecommerce.Infra.Middleware;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 
 // Add services to the container.
-
 builder.Services.AddControllers();
 
-builder.Services.AddDbContext<EcommerceDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+builder.Services.AddDependency();
+builder.Services.AddDbContextDependency(builder.Configuration);
+builder.Services.AddSwaggerDoc();
+builder.Services.AddConfiguration();
 
 var app = builder.Build();
 
@@ -17,6 +19,8 @@ var app = builder.Build();
 if (app.Environment.IsDevelopment())
 {
 }
+
+app.UseSwaggerUI();
 
 app.UseHttpsRedirection();
 

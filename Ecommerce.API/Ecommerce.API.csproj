@@ -15,6 +15,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Ecommerce.Data.Context\Ecommerce.Data.Context.csproj" />
+    <ProjectReference Include="..\Ecommerce.Infra.Middleware\Ecommerce.Infra.Middleware.csproj" />
   </ItemGroup>
 
 </Project>

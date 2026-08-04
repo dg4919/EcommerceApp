@@ -1,8 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Ecommerce.Service.Infra
+﻿
+namespace Ecommerce.Infra.CrossCutting
 {
     public static class Response
     {

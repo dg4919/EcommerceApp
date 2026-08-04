@@ -7,11 +7,12 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="AutoMapper" Version="16.2.0" />
+    <PackageReference Include="AutoMapper" Version="13.0.1" />
     <PackageReference Include="MediatR" Version="14.2.0" />
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\Ecommerce.Bus\Ecommerce.Bus.csproj" />
     <ProjectReference Include="..\Ecommerce.Data.Entity\Ecommerce.Data.Entity.csproj" />
   </ItemGroup>
 

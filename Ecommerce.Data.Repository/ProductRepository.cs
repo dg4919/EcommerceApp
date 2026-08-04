@@ -9,10 +9,10 @@ namespace Ecommerce.Data.Repository
     {
         public ProductRepository(EcommerceDbContext dbContext) : base(dbContext) { }
 
-        public async Task<Product> FindByUniqueId(Guid Id)
-        {
-            var employee = await _dbset.SingleOrDefaultAsync(x => x.Id == 1);
-            return employee;
-        }
+        //public async Task<Product> FindByUniqueId(Guid Id)
+        //{
+        //    var product = await _dbset.SingleOrDefaultAsync(x => x.Id == Id);
+        //    return product;
+        //}
     }
 }

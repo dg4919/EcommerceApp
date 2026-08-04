@@ -1,5 +1,5 @@
-﻿using Ecommerce.Service.Dto;
-using Ecommerce.Service.Infra;
+﻿using Ecommerce.Infra.CrossCutting;
+using Ecommerce.Infra.Dto;
 
 namespace Ecommerce.Service
 {

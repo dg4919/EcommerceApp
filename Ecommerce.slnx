@@ -1,8 +1,11 @@
 <Solution>
   <Project Path="Ecommerce.API/Ecommerce.API.csproj" />
+  <Project Path="Ecommerce.Bus/Ecommerce.Bus.csproj" />
   <Project Path="Ecommerce.Data.Configuration/Ecommerce.Data.Configuration.csproj" />
   <Project Path="Ecommerce.Data.Context/Ecommerce.Data.Context.csproj" />
   <Project Path="Ecommerce.Data.Entity/Ecommerce.Data.Entity.csproj" />
   <Project Path="Ecommerce.Data.Repository/Ecommerce.Data.Repository.csproj" />
+  <Project Path="Ecommerce.Infra.Middleware/Ecommerce.Infra.Middleware.csproj" />
+  <Project Path="Ecommerce.Infra/Ecommerce.Infra.csproj" />
   <Project Path="Ecommerce.Service/Ecommerce.Service.csproj" />
 </Solution>

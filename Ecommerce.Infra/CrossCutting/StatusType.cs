@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Ecommerce.Service.Infra
+namespace Ecommerce.Infra.CrossCutting
 {
     public class StatusType
     {

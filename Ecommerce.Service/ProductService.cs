@@ -1,14 +1,12 @@
 ﻿using AutoMapper;
-using Ecommerce.Service.Dto;
-using Ecommerce.Service.Infra;
+using Ecommerce.Bus.Commands;
+using Ecommerce.Infra.CrossCutting;
+using Ecommerce.Infra.Dto;
 using MediatR;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Ecommerce.Service
 {
-    internal class ProductService : IProductService
+    public class ProductService : IProductService
     {
         public async Task<Response<int>> CreateProduct(ProductDto dto)
         {
