@@ -1,6 +1,5 @@
 ﻿using Ecommerce.Data.Entity.Models.Common;
 using Ecommerce.Data.Entity.Types;
-using System.ComponentModel.DataAnnotations;
 
 namespace Ecommerce.Data.Entity.Models
 {

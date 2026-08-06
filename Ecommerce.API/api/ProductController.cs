@@ -1,6 +1,5 @@
 ﻿using Ecommerce.Infra.Dto;
 using Ecommerce.Service;
-using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Ecommerce.API.api

@@ -1,7 +1,5 @@
-﻿using AutoMapper;
-using Ecommerce.Bus.Mapper;
+﻿using Ecommerce.Bus.Mapper;
 using Microsoft.Extensions.DependencyInjection;
-using System;
 
 namespace Ecommerce.Infra.Middleware
 {

@@ -1,9 +1,6 @@
 ﻿using Ecommerce.Data.Configuration;
 using Ecommerce.Data.Entity.Models;
 using Microsoft.EntityFrameworkCore;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Ecommerce.Data.Context
 {

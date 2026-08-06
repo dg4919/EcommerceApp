@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Ecommerce.Data.Entity.Types
+﻿namespace Ecommerce.Data.Entity.Types
 {
     public enum ProductType
     {

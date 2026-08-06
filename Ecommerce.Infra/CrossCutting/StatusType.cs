@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Ecommerce.Infra.CrossCutting
+﻿namespace Ecommerce.Infra.CrossCutting
 {
     public class StatusType
     {

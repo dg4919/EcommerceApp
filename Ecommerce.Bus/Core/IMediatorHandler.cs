@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Ecommerce.Bus.Core
+﻿namespace Ecommerce.Bus.Core
 {
     public interface IMediatorHandler
     {

@@ -1,9 +1,6 @@
 ﻿using Ecommerce.Data.Entity.Models.Common;
 using Microsoft.EntityFrameworkCore;
-using System;
-using System.Collections.Generic;
 using System.Linq.Expressions;
-using System.Text;
 
 namespace Ecommerce.Data.Repository.Base
 {

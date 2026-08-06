@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace Ecommerce.Data.Entity.Models.Common
+﻿namespace Ecommerce.Data.Entity.Models.Common
 {
     public interface IAuditableEntity<T> where T : struct
     {

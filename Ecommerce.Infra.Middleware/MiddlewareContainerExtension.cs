@@ -3,9 +3,6 @@ using Ecommerce.Infra.Middleware.Swagger;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Ecommerce.Infra.Middleware
 {

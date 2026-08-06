@@ -1,7 +1,6 @@
 ﻿using Ecommerce.Data.Context;
 using Ecommerce.Data.Entity.Models;
 using Ecommerce.Data.Repository.Base;
-using Microsoft.EntityFrameworkCore;
 
 namespace Ecommerce.Data.Repository
 {

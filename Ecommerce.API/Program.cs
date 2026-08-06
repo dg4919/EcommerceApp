@@ -1,6 +1,4 @@
-using Ecommerce.Data.Context;
 using Ecommerce.Infra.Middleware;
-using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 

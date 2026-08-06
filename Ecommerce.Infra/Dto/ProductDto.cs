@@ -1,7 +1,4 @@
 ﻿using Ecommerce.Data.Entity.Types;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace Ecommerce.Infra.Dto
 {

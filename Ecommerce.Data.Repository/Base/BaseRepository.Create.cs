@@ -1,8 +1,4 @@
 ﻿using Ecommerce.Data.Entity.Models.Common;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
 
 namespace Ecommerce.Data.Repository.Base
 {
